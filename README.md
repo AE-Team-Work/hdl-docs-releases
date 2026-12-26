@@ -2,12 +2,12 @@
 
 Dongwoon Anatech Haptic Design Lab 솔루션의 고객용 소개 자료와 사용 가이드입니다.
 
-**바로 보기 → https://magi8051.github.io/hdl-docs-releases/**
+**바로 보기 → https://ae-team-work.github.io/hdl-docs-releases/**
 
 | 솔루션 | 상세 페이지 | 자료 |
 |---|---|---|
-| HapTune Studio + SAC Board | [haptune-studio/](https://magi8051.github.io/hdl-docs-releases/haptune-studio/) | 소개 페이지 |
-| Piezo Haptic Demo Unit (DW3M120) | [piezo-haptic-demo/](https://magi8051.github.io/hdl-docs-releases/piezo-haptic-demo/) | 제품 가이드 |
+| HapTune Studio + SAC Board | [haptune-studio/](https://ae-team-work.github.io/hdl-docs-releases/haptune-studio/) | 소개 페이지 |
+| Piezo Haptic Demo Unit (DW3M120) | [piezo-haptic-demo/](https://ae-team-work.github.io/hdl-docs-releases/piezo-haptic-demo/) | 제품 가이드 |
 
 
 모든 페이지는 한국어 · English · 简体中文 을 지원합니다 (`?lang=ko` · `?lang=en` · `?lang=zh`).
